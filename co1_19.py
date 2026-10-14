@@ -1,5 +1,6 @@
 # GCD of Two Numbers
 import math
-
-result = math.gcd(48, 18)
+num1=int(input("Enter the number:"))
+num2=int(input("Enter the number:"))
+result = math.gcd(num1, num2)
 print(result) 
