@@ -6,7 +6,7 @@ class Rectangle:
     def area(self):
         return self.length * self.width
 
-    def __lt__(r1, r2):
+    def __lt__(self,other):
        return self.area() < other.area()
 
 r1 = Rectangle(9, 5)
